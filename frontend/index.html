@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat">
+    <header>
+      <h1>AI Chat</h1>
+      <button type="button" id="new-chat">New chat</button>
+    </header>
+
+    <div id="messages" aria-live="polite"></div>
+
+    <form id="chat-form">
+      <div id="previews" hidden></div>
+      <div class="row">
+        <input type="file" id="image-input" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden>
+        <button type="button" id="attach" title="Attach images" aria-label="Attach images">📎</button>
+        <textarea id="input" rows="2" placeholder="Type a message..." aria-label="Message" autofocus></textarea>
+        <button type="submit" id="send">Send</button>
+      </div>
+    </form>
+  </main>
+  <script src="markdown.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
